@@ -1,6 +1,6 @@
 {
   "store": "zago",
-  "updatedAt": "2026-11-23T14:40:46.429Z",
+  "updatedAt": "2026-11-30T15:32:54.337Z",
   "feedType": "shopify",
   "products": [
     {
@@ -2245,7 +2245,7 @@
         "Tables basses"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -4018,7 +4018,7 @@
         "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -4642,7 +4642,7 @@
         "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -6730,7 +6730,7 @@
         "VALTA"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -7114,7 +7114,7 @@
         "Chaises repas"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -7286,30 +7286,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-15068474474836",
-      "store": "zago",
-      "title": "Table basse D80 en verre beige mat",
-      "description": "La table basse D80 en verre mat séduit par son design contemporain et son allure minimaliste. Son large plateau en verre mat de 80 cm de diamètre apporte une sensation d'espace et de légèreté, tout en diffusant une esthétique douce et élégante. Associé à un pied en MDF laqué à la finition mate, son design sculptural crée une silhouette harmonieuse qui attire subtilement le regard. Avec une hauteur",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants> Tables> Tables basses",
-      "price": 259,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-basse-d80-en-verre-beige-mat-trefle-tb80v022m",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/trefle-tb80v022m__ps_01.png?v=1775603683",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Meubles meublants",
-        "Tables",
-        "Tables basses",
-        "TREFLE"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-15068473557332",
       "store": "zago",
       "title": "Table basse D80 en verre rouge brillant",
@@ -7378,7 +7354,7 @@
         "TREFLE"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -10690,7 +10666,7 @@
         "Tables repas"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -11721,7 +11697,7 @@
         "que RETRAIT MAGASIN"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -12009,7 +11985,7 @@
         "Meubles meublants"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -14191,7 +14167,7 @@
         "Poufs"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -19110,7 +19086,7 @@
         "Meubles de salon - salle a manger"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -22830,7 +22806,7 @@
         "Famiroot"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {

@@ -1,6 +1,6 @@
 {
   "store": "honore-deco",
-  "updatedAt": "2026-11-23T13:58:50.561Z",
+  "updatedAt": "2026-11-30T14:52:02.734Z",
   "feedType": "shopify",
   "products": [
     {
@@ -641,10 +641,10 @@
       "colors": [],
       "materials": [],
       "styles": [
+        "archives sales",
         "Corde",
         "Luminaires",
-        "new24",
-        "Parasol"
+        "new24"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -699,102 +699,6 @@
       "source": "feed"
     },
     {
-      "id": "honore-deco-15776942817624",
-      "store": "honore-deco",
-      "title": "Bague Dolorès diamant or jaune 18k - Collaboration Emmanuelle d'Ortoli Joaillerie x Honoré",
-      "description": "Emmanuelle d'Ortoli Joaillerie x Honoré Déco Fruit de la collaboration entre Emmanuelle d’Ortoli et Honoré Déco , la bague Dolorès réinterprète les mouvements des vagues méditerranéennes dans une création délicate et contemporaine. Son motif ondoyant en or jaune 18 carats est sublimé par trois diamants lumineux, évoquant les reflets du soleil sur l’eau. Une pièce élégante et intemporelle pensée co",
-      "category": "",
-      "rawCategory": "bijoux",
-      "price": 850,
-      "currency": "EUR",
-      "url": "https://honoredeco.com/products/bague-dolores-diamant-or-jaune-18k",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/IMG_1182.jpg?v=1779891250",
-      "brand": "Honoré Déco",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "collab",
-        "spo-cs-disabled",
-        "spo-default",
-        "spo-enabled"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "honore-deco-15776908771672",
-      "store": "honore-deco",
-      "title": "Pendentif Soleil diamant or jaune 18k - Collaboration Emmanuelle d'Ortoli Joaillerie x Honoré",
-      "description": "Emmanuelle d'Ortoli Joaillerie x Honoré Déco Imaginé dans le cadre de la collaboration entre Emmanuelle d’Ortoli et Honoré Déco , le pendentif Soleil s’inspire du motif solaire iconique brodé sur le linge Honoré. Pensé comme un talisman lumineux, ce pendentif en or jaune 18 carats révèle un diamant central éclatant. À porter seul ou en accumulation, il célèbre la chaleur, la lumière et l’élégance ",
-      "category": "",
-      "rawCategory": "bijoux",
-      "price": 770,
-      "currency": "EUR",
-      "url": "https://honoredeco.com/products/pendentif-soleil-diamant-or-jaune-18k",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/SS26Colliersoleilx2.jpg?v=1779888512",
-      "brand": "Honoré Déco",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "collab",
-        "spo-cs-disabled",
-        "spo-default",
-        "spo-enabled"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "honore-deco-15776896909656",
-      "store": "honore-deco",
-      "title": "Bracelet Soleil diamant or jaune 18k - Collaboration Emmanuelle d'Ortoli Joaillerie x Honoré",
-      "description": "Emmanuelle d'Ortoli Joaillerie x Honoré Déco Inspiré du soleil graphique emblématique de Honoré Déco , le bracelet Soleil est né de la collaboration avec Emmanuelle d’Ortoli . Réalisé en or jaune 18 carats et monté sur un cordon coloré, il capture l’énergie solaire et chaleureuse de la Méditerranée. Son diamant central apporte un éclat précieux à cette création pensée comme un porte-bonheur lumine",
-      "category": "",
-      "rawCategory": "bijoux",
-      "price": 770,
-      "currency": "EUR",
-      "url": "https://honoredeco.com/products/bracelet-soleil-diamant-or-jaune-18k",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/IMG_1243_copie.jpg?v=1779975429",
-      "brand": "Honoré Déco",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "collab",
-        "spo-cs-disabled",
-        "spo-default",
-        "spo-enabled"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "honore-deco-15776874758488",
-      "store": "honore-deco",
-      "title": "Puce d'oreille Dolorès diamant or jaune 18k - Collaboration Emmanuelle d'Ortoli Joaillerie x Honoré",
-      "description": "Emmanuelle d'Ortoli Joaillerie x Honoré Déco Née de la rencontre entre l’univers joaillier délicat d’ Emmanuelle d’Ortoli et l’esthétique solaire d’ Honoré Déco , la puce d’oreille Dolorès reprend les lignes ondoyantes emblématiques de la collection Dolorès. Réalisée en or jaune 18 carats, elle épouse délicatement l’oreille tandis qu’un diamant vient capter la lumière comme un éclat de soleil sur ",
-      "category": "",
-      "rawCategory": "bijoux",
-      "price": 325,
-      "currency": "EUR",
-      "url": "https://honoredeco.com/products/puce-doreille-dolores",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/IMG_1179.jpg?v=1779886163",
-      "brand": "Honoré Déco",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "collab",
-        "spo-cs-disabled",
-        "spo-default",
-        "spo-enabled"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "honore-deco-14768433758552",
       "store": "honore-deco",
       "title": "Table haute rectangle céramique Dolores",
@@ -815,7 +719,7 @@
         "spo-cs-disabled"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -1664,7 +1568,7 @@
       "title": "Fauteuil Croisette velours tartan",
       "description": "Fauteuil Croisette velours tartan Icônes de la marque Honoré, ces fauteuils reviennent cette année dans une nouvelle déclinaison en velours tartan. Une évidence née d’un voyage en Écosse, où les paysages, les textures et les motifs traditionnels ont nourri l’envie de revisiter ces pièces emblématiques. Leur structure fine en métal, signature de la collection, dessine une silhouette légère et graph",
       "category": "fauteuil",
-      "rawCategory": "fauteuil",
+      "rawCategory": "Fauteuil",
       "price": 930,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/fauteuil-croisette-velours-tartan",
@@ -2623,7 +2527,7 @@
       "title": "Fauteuil Croisette Miniature - HONORÉ 40 ANS",
       "description": "Fauteuil Croisette Miniature – Édition 40 ans Série limitée à 30 exemplaires numérotés – Avec certificat d’authenticité Pour célébrer ses 40 ans, Honoré réinvente l’un de ses modèles les plus iconiques : le fauteuil Croisette, dans une édition anniversaire exclusive. Fabriquée à la main en série ultra limitée (seulement 30 exemplaires numérotés), chaque pièce est livrée avec son certificat d’authe",
       "category": "fauteuil",
-      "rawCategory": "fauteuil",
+      "rawCategory": "accessoires",
       "price": 149,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/fauteuil-croisette-miniature",
@@ -2902,7 +2806,7 @@
         "Fauteuil"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -2950,7 +2854,7 @@
         "spo-default"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3022,7 +2926,7 @@
         "spo-cs-disabled"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3094,7 +2998,7 @@
         "spo-default"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3262,7 +3166,7 @@
         "chaise"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3310,7 +3214,7 @@
         "new"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3334,7 +3238,7 @@
         "Outdoor"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3382,7 +3286,7 @@
         "Fauteuil"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3430,7 +3334,7 @@
         "Outdoor"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3550,7 +3454,7 @@
         "spo-cs-disabled"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3862,7 +3766,7 @@
         "new24"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -3934,7 +3838,7 @@
         "lampadaire"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -4356,7 +4260,7 @@
         "Luminaires"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -5050,7 +4954,7 @@
         "cuir"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -5677,7 +5581,7 @@
         "spo-default"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -6068,7 +5972,7 @@
       "id": "honore-deco-5407237963933",
       "store": "honore-deco",
       "title": "Fauteuil Eldorado Toile Simple",
-      "description": "0 Eldorado est une gamme de fauteuils Honoré qui invite à la détente et respire le soleil ! Sa toile simple est solide, déhoussable et déperlante ce qui vous permet de laisser votre Fauteuil Eldorado à l'intérieur comme à l'extérieur, sur votre terrasse ou dans votre jardin. Sa structure est de forme cubique et un joli motif de poisson ou de soleil décore ses accoudoirs. Vous pouvez personnaliser ",
+      "description": "Fauteuil Eldorado Toile Simple Eldorado est une gamme de fauteuils Honoré qui invite à la détente et respire le soleil ! Sa toile simple est solide, déhoussable et déperlante ce qui vous permet de laisser votre Fauteuil Eldorado à l'intérieur comme à l'extérieur, sur votre terrasse ou dans votre jardin. Sa structure est de forme cubique et un joli motif de poisson ou de soleil décore ses accoudoir",
       "category": "fauteuil",
       "rawCategory": "Assises",
       "price": 450,
@@ -6310,7 +6214,7 @@
       "title": "Suspension Parasol à Franges - Taille L",
       "description": "Suspension Parasol à Frange - Taille L La suspension parasol à franges est inspirée des parasols à frange que l'on trouvait dans les années 60 sur les plages de la French Riviera ou les plages de la côte italienne. Ce luminaire en raphia avec ces franges colorées : dorées, vertes, oranges, noires ou marrons, donnera un coté chic à tous vos intérieurs. Voici les combinaisons : Structure en fer doré",
       "category": "luminaire_plafond",
-      "rawCategory": "luminaires",
+      "rawCategory": "LUMINAIRES AUTRES",
       "price": 420,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/suspension-parasol-franges-taille-l",
@@ -6334,11 +6238,11 @@
       "title": "Suspension Parasol à Franges - Taille M",
       "description": "Suspension Parasol à Franges - Taille M La suspension parasol à franges est inspirée des parasols à franges que l'on trouvait dans les années 60 sur les plages de la French Riviera ou les plages de la côte italienne. Ce luminaire en raphia avec ces franges colorées : dorées, vertes, oranges, noires ou marrons donnera un coté chic à tous vos intérieurs. Voici les combinaisons : Structure en fer dor",
       "category": "luminaire_plafond",
-      "rawCategory": "luminaires",
+      "rawCategory": "LUMINAIRES AUTRES",
       "price": 320,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/suspension-parasol-franges-taille-m",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/products/frangesdoreestaillem.jpg?v=1736280063",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/G29_8e6cefce-9a6e-4ae5-8f88-92d5545154a8.jpg?v=1794241078",
       "brand": "honoredeco",
       "colors": [],
       "materials": [],
@@ -6406,7 +6310,7 @@
       "title": "Suspension Parasol à Franges - Taille S",
       "description": "Suspension Parasol à Franges - Taille S La suspension est inspirée des parasols à franges que l'on trouvaient dans les années 60 sur les plages de la French Riviera ou de la côte italienne . Elle donnera un air de vacances à votre intérieur. Ce luminaire avec des franges colorées : dorées, vertes, oranges, noires ou marrons, donnera un coté chic à tous vos intérieurs. Faites votre mix & match ! La",
       "category": "luminaire_plafond",
-      "rawCategory": "luminaires",
+      "rawCategory": "LUMINAIRES AUTRES",
       "price": 110,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/suspension-parasol-franges",
@@ -6454,7 +6358,7 @@
       "title": "Fauteuil Croisette Velours",
       "description": "Fauteuil Croisette Velours L'incontournable fauteuil Honoré à l’esprit So Vintage. Le fauteuil Croisette est réalisé à la main par nos artisans marocains. Disponible en mix & match : structure en fer noir, brun, rouge, blanc, doré ou écru (NEW) coussins déhoussables en velours disponible en camel, vert mousse, vert forêt, jaune, rose poudre, bleu céladon, brick, écru et noir. Accoudoirs en bois cl",
       "category": "fauteuil",
-      "rawCategory": "Assises",
+      "rawCategory": "Fauteuil",
       "price": 850,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/fauteuil-croisette-velours",
@@ -6478,7 +6382,7 @@
       "title": "Fauteuil Croisette Coton",
       "description": "Fauteuil Croisette Coton L'incontournable fauteuil Honoré à l’esprit So Vintage. Le fauteuil Croisette est réalisé à la main par nos artisans marocains. Disponible en mix & match structure en fer noir, brun, rouge, blanc ou doré coussins déhoussables en coton avec passepoil blanc, disponible en jaune, blanc, bleu indigo et brick (new). Pour les housses en couleur , nettoyage à sec. Accoudoirs en b",
       "category": "fauteuil",
-      "rawCategory": "Assises",
+      "rawCategory": "Fauteuil",
       "price": 690,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/fauteuil-croisette-coton",
@@ -6613,7 +6517,7 @@
         "cuir"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     }
   ]

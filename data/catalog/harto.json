@@ -1,6 +1,6 @@
 {
   "store": "harto",
-  "updatedAt": "2026-11-23T13:58:47.095Z",
+  "updatedAt": "2026-11-30T14:52:00.139Z",
   "feedType": "shopify",
   "products": [
     {
@@ -61,69 +61,6 @@
       "materials": [],
       "styles": [
         "Eustache"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
-      "id": "harto-12134708740360",
-      "store": "harto",
-      "title": "Secrétaire Hyppolite, chêne naturel, métal blanc irisé - Ancien modèle",
-      "description": "Le secrétaire Hyppolite en chêne offre de nombreux rangements avec ses tiroirs et niches symétriques. Son piètement croisé en métal blanc apporte une touche contemporaine.",
-      "category": "bureau",
-      "rawCategory": "BUREAU",
-      "price": 450,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/secretaire-hyppolite-chene-naturel-metal-blanc-irise-ancien-modele",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_0a86a4e4-97c8-4312-b4b1-52bc0f0434ff.png?v=1727792828",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Hyppolite"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
-      "id": "harto-12134702678280",
-      "store": "harto",
-      "title": "Bureau Honoré, noyer, laqué gris ardoise - Ancien modèle",
-      "description": "Le bureau Honoré en noyer et laque gris ardoise, associe praticité et esthétique avec son large plateau, son tiroir et son rangement astucieux pour câbles. Fabriqué au Portugal.",
-      "category": "bureau",
-      "rawCategory": "BUREAU",
-      "price": 594,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/bureau-honore-noyer-laque-gris-ardoise-ancien-modele",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/12010723069-harto-honore-bureau-pupitre-tiroir-noyer-gris-antracite-9.webp?v=1741778439",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Honoré"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
-      "id": "harto-12134697042184",
-      "store": "harto",
-      "title": "Secrétaire mural Gaston 80 cm, noyer, Tiroirs gris clair/gris ardoise - Ancien modèle",
-      "description": "Le bureau mural Gaston 80cm en noyer est très apprécié pour son gain de place offrant quand même une belle surface de travail et des rangements.",
-      "category": "bureau",
-      "rawCategory": "BUREAU",
-      "price": 477,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/secretaire-mural-gaston-80-cm-noyer-tiroirs-gris-clair-gris-ardoise-copie",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_0f448afa-0f86-4ed7-8320-481864914e62.png?v=1730869978",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Gaston"
       ],
       "dimensionsCm": null,
       "availability": "out of stock",
@@ -1286,27 +1223,6 @@
       "source": "feed"
     },
     {
-      "id": "harto-9502627070216",
-      "store": "harto",
-      "title": "Table basse Camille S, Chêne naturel",
-      "description": "La petite table basse Camille S 50x50 cm en chêne naturel allie lignes fluides et sobriété élégante. Une création de Guillaume Delvigne.",
-      "category": "table_basse",
-      "rawCategory": "TABLE BASSE",
-      "price": 486,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/camille-table-basse-s-chene",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_f3ceb414-7862-4cb5-865e-b34ca9d38379.png?v=1730739232",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Camille"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
       "id": "harto-9502669275400",
       "store": "harto",
       "title": "Suspension Carmen S 50cm, gris ardoise",
@@ -1640,27 +1556,6 @@
       ],
       "dimensionsCm": null,
       "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "harto-9502917886216",
-      "store": "harto",
-      "title": "Cabinet Gabin, chêne naturel, métal gris ardoise mat",
-      "description": "Le cabinet Gabin en chêne naturel et métal gris ardoise ajouré transforme votre salon en coin bar : tiroir spacieux et tablette rétractable.",
-      "category": "rangement",
-      "rawCategory": "RANGEMENT",
-      "price": 1110,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/gabin-cabinet-chene-gris-ardoise",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_4157a731-ba9b-4475-89f6-b86f78055d19.png?v=1730861633",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Gabin"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
       "source": "feed"
     },
     {
