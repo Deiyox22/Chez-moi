@@ -1,6 +1,6 @@
 {
   "store": "fly",
-  "updatedAt": "2026-11-30T15:17:56.883Z",
+  "updatedAt": "2026-12-07T15:06:23.533Z",
   "feedType": "sitemap-jsonld",
   "products": [
     {
@@ -2854,25 +2854,6 @@
       "source": "feed"
     },
     {
-      "id": "fly-174277",
-      "store": "fly",
-      "title": "Coussin ours - PEAKI",
-      "description": "Découvrez le coussin PEAKI en forme d'ours, un compagnon doux et câlin qui apportera une touche de confort et de charme à la chambre de votre enfant. Avec son design adorable et sa forme ludique, ce coussin est parfait pour les moments de jeu, de détente et de câlins.",
-      "category": "coussin",
-      "rawCategory": "",
-      "price": 8.9,
-      "currency": "EUR",
-      "url": "https://fly.fr/boutique/decoration/enfants/peaki-coussin-ours/",
-      "imageUrl": "https://fly.fr/wp-content/uploads/2024/05/peaki-coussin-ours.jpg",
-      "brand": "FLY",
-      "colors": [],
-      "materials": [],
-      "styles": [],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "fly-168218",
       "store": "fly",
       "title": "Suspension - SAM",
@@ -4745,6 +4726,25 @@
       "currency": "EUR",
       "url": "https://fly.fr/boutique/meubles/assises/chaises/slano-chaise-bouclette/",
       "imageUrl": "https://fly.fr/wp-content/uploads/2024/05/slano-chaise-bouclette.jpg",
+      "brand": "FLY",
+      "colors": [],
+      "materials": [],
+      "styles": [],
+      "dimensionsCm": null,
+      "availability": "in stock",
+      "source": "feed"
+    },
+    {
+      "id": "fly-197323B-1",
+      "store": "fly",
+      "title": "Rocking-chair - OLMETO",
+      "description": "Plongez dans une oasis de détente ultime avec le rocking-chair OLMETO. Conçu pour offrir un confort exceptionnel et un style intemporel, ce fauteuil à bascule deviendra rapidement votre endroit préféré pour vous relaxer après une longue journée.",
+      "category": "canape",
+      "rawCategory": "",
+      "price": 149.9,
+      "currency": "EUR",
+      "url": "https://fly.fr/boutique/meubles/canapes/fauteuils-canapes/olmeto-rocking-chair/",
+      "imageUrl": "https://fly.fr/wp-content/uploads/2024/05/olmeto-rocking-chair-7.jpg",
       "brand": "FLY",
       "colors": [],
       "materials": [],
