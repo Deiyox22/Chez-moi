@@ -1,6 +1,6 @@
 {
   "store": "honore-deco",
-  "updatedAt": "2026-12-07T14:37:38.107Z",
+  "updatedAt": "2026-12-14T20:22:09.634Z",
   "feedType": "shopify",
   "products": [
     {
@@ -105,7 +105,7 @@
       "description": "Coussin rectangulaire en velours Honoré Un velours doux, des couleurs chaudes et un petit bouton recouvert pour la touche finale. Ce coussin rectangulaire apporte au salon, à la chambre ou à la banquette une lumière toute méditerranéenne, comme un coucher de soleil posé sur le canapé. Son passepoil, tout en finesse, souligne la forme. Le velours accroche la lumière et change de nuance au fil de la",
       "category": "coussin",
       "rawCategory": "COUSSIN VELOURS",
-      "price": 65,
+      "price": 69,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/coussin-en-velours-bouton-en-velours-honore-30x50cm",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/COUSSIN_7.jpg?v=1794924398",
@@ -1398,7 +1398,7 @@
       "id": "honore-deco-15541204058456",
       "store": "honore-deco",
       "title": "Transat Campo outdoor bicolore",
-      "description": "Transat Campo outdoor bicolore Le transat Campo fait son grand retour cette saison avec de nouveaux coloris inspirés tout droit des années 70, apportant une touche à la fois rétro par ces coloris et moderne par son design. Inspiré par la villa E1027 de la designer et architecte Eileen Gray, il se distingue par ses toiles bicolores élégantes : Forest Green / Desert, Tangerine / Desert ou Brownie / ",
+      "description": "Transat Campo outdoor bicolore Le transat Campo fait son grand retour cette saison avec de nouveaux coloris inspirés tout droit des années 70, apportant une touche à la fois rétro par ces coloris et moderne par son design. Il se distingue par ses toiles bicolores élégantes : Forest Green / Desert, Tangerine / Desert ou Brownie / Desert associées à une structure en fer revisitée dans les teintes be",
       "category": "fauteuil",
       "rawCategory": "fauteuil",
       "price": 1025,
@@ -3146,30 +3146,6 @@
       "source": "feed"
     },
     {
-      "id": "honore-deco-9900706333016",
-      "store": "honore-deco",
-      "title": "Transat Campo Bicolore",
-      "description": "Transat Campo Bicolore Le transat CAMPO bicolore est un subtil hommage à la designer et architecte Eileen Gray et une déclaration d'amour à la vie en plein air. Le mélange de couleurs pastels et douces, l'épaisseur de la structure et le cordage des tissus tels un lit de camp caractérisent cette nouvelle pièce imaginée par Ingrid Giribone. Un objet qui allie à la fois confort et esthétique apporte ",
-      "category": "fauteuil",
-      "rawCategory": "Assises",
-      "price": 1025,
-      "currency": "EUR",
-      "url": "https://honoredeco.com/products/transat-campo-bicolore",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/DSCF3410_KR.jpg?v=1771598361",
-      "brand": "honoredeco",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "bicolore",
-        "campo",
-        "chaise"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
       "id": "honore-deco-9866854433112",
       "store": "honore-deco",
       "title": "Tabouret de Bar Palmer Outdoor Bicolore",
@@ -4468,7 +4444,7 @@
         "spo-disabled"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -4883,7 +4859,7 @@
         "Céramique",
         "Luminaires",
         "spo-default",
-        "spo-enabled"
+        "spo-disabled"
       ],
       "dimensionsCm": null,
       "availability": "in stock",

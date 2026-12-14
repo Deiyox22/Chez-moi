@@ -1,6 +1,6 @@
 {
   "store": "harto",
-  "updatedAt": "2026-12-07T14:37:34.638Z",
+  "updatedAt": "2026-12-14T20:22:07.163Z",
   "feedType": "shopify",
   "products": [
     {
@@ -1891,7 +1891,7 @@
         "Luce"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
