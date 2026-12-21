@@ -1,6 +1,6 @@
 {
   "store": "zago",
-  "updatedAt": "2026-12-14T21:03:34.358Z",
+  "updatedAt": "2026-12-21T12:19:48.325Z",
   "feedType": "shopify",
   "products": [
     {
@@ -66,10 +66,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "MANHATTAN",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -139,9 +139,9 @@
       "materials": [],
       "styles": [
         "ELFY",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3037,7 +3037,7 @@
         "Chaises hautes"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -4202,8 +4202,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "Chaises",
-        "Chaises hautes"
+        "best-seller",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4416,10 +4416,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "LINEA",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4440,10 +4440,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "GATSBY",
         "Meubles meublants",
-        "Tables"
+        "Tables",
+        "Tables basses"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4714,30 +4714,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11739055751508",
-      "store": "zago",
-      "title": "Chaise snack bleu canard",
-      "description": "Découvrez les chaises plan de travail de la collection Sense. Déclinées en gris clair , gris foncé , marron clair et bleu foncé elles sont idéales pour les cuisines disposant d'un plan de travail ou d'un îlot central . En effet, la hauteur d'assise de 65 cm s'intègre parfaitement sous les plans de travail qui mesurent en général 70 cm. Cette chaise offre une structure solide en contreplaqué, garni",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises hautes",
-      "price": 57,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-plan-de-travail-tissu-bleu-fonce-pietement-metal-h-65-cm-sense-20557",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_965ee737-ff7f-4338-8f5a-054f3131c347.jpg?v=1734500352",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises hautes",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11740257419604",
       "store": "zago",
       "title": "Canapé d'angle lin sable - Angle gauche",
@@ -4755,31 +4731,7 @@
         "Assises",
         "Canapes d'angle",
         "CERVIONE",
-        "exclu CCHEZVOUS1"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738534773076",
-      "store": "zago",
-      "title": "Bout de canapé naturel",
-      "description": "Craquez pour ce bout de canapé Pia ultra-pratique. Le plateau est composé de MDF plaqué chêne , le pied, lui, est en métal peint . Il mesure 30 cm de longueur, 40 cm de profondeur, et 60 cm de hauteur . La hauteur et le pied de cette table d'appoint vous permettront de la placer sur le canapé, idéale pour un plateau TV par exemple. On aime également l'association du métal noir et du chêne clair qu",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants > Tables > Bouts de canapé",
-      "price": 35.6,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/bout-de-canape-naturel-plaque-chene-pia-18711",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_4216cb72-10ba-436a-ab63-3a1a029fdb5b.jpg?v=1734478200",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Bouts de canape",
-        "Famiroot",
-        "Meubles meublants",
-        "PIA"
+        "exclu GEFCO"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -5046,7 +4998,7 @@
         "TIMI"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -5094,7 +5046,7 @@
         "TIMI"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -5526,7 +5478,7 @@
         "RUBIK"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -5955,7 +5907,7 @@
         "AMEO",
         "Assises",
         "Autres types d'assises",
-        "Poufs"
+        "best-seller"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -6198,7 +6150,7 @@
         "Meubles meublants"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -6649,9 +6601,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises repas",
-        "YUKO"
+        "Chaises repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -6961,9 +6913,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises repas",
-        "SILA"
+        "Chaises repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -7038,7 +6990,7 @@
         "SILA"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -7057,9 +7009,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises repas",
-        "KOTA"
+        "Chaises repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -8886,7 +8838,7 @@
         "Tables basses"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -8982,7 +8934,7 @@
         "Meubles meublants"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -10225,9 +10177,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "MODA",
-        "Sièges de bureaux"
+        "MODA"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11088,9 +11040,9 @@
       "materials": [],
       "styles": [
         "Billots",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "LUMA"
+        "LUMA",
+        "Meubles de cuisine"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11112,9 +11064,9 @@
       "materials": [],
       "styles": [
         "Billots",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "LANZA"
+        "LANZA",
+        "Meubles de cuisine"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11138,7 +11090,7 @@
         "Assises",
         "Canapes d'angle",
         "CERVIONE",
-        "exclu CCHEZVOUS1"
+        "exclu GEFCO"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11162,7 +11114,7 @@
         "Assises",
         "Canapes convertibles",
         "CERVIONE",
-        "exclu CCHEZVOUS1"
+        "exclu GEFCO"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11186,7 +11138,7 @@
         "Assises",
         "Canapes d'angle",
         "CERVIONE",
-        "exclu CCHEZVOUS1"
+        "exclu GEFCO"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11209,8 +11161,8 @@
       "styles": [
         "Assises",
         "Canapes d'angle",
-        "exclu CCHEZVOUS1",
-        "exclu GEFCO"
+        "exclu GEFCO",
+        "exclu GLS"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11233,8 +11185,8 @@
       "styles": [
         "Assises",
         "Canapes d'angle",
-        "exclu CCHEZVOUS1",
-        "exclu GEFCO"
+        "exclu GEFCO",
+        "exclu GLS"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11257,8 +11209,8 @@
       "styles": [
         "Assises",
         "Canapes convertibles",
-        "exclu CCHEZVOUS1",
-        "exclu GEFCO"
+        "exclu GEFCO",
+        "exclu GLS"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11281,8 +11233,8 @@
       "styles": [
         "Assises",
         "Canapes d'angle",
-        "exclu CCHEZVOUS1",
-        "exclu GEFCO"
+        "exclu GEFCO",
+        "exclu GLS"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11305,8 +11257,8 @@
       "styles": [
         "Assises",
         "Canapes d'angle",
-        "exclu CCHEZVOUS1",
-        "exclu GEFCO"
+        "exclu GEFCO",
+        "exclu GLS"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11375,10 +11327,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "FABRIK",
         "Meubles de salon - salle à manger",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Meubles TV"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11424,9 +11376,9 @@
       "materials": [],
       "styles": [
         "DOCKER",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11447,10 +11399,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "exclu GLS",
         "Famiroot",
-        "GALA"
+        "GALA",
+        "Meubles bas"
       ],
       "dimensionsCm": null,
       "availability": "out of stock",
@@ -11472,9 +11424,9 @@
       "materials": [],
       "styles": [
         "ALVA",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11544,12 +11496,12 @@
       "materials": [],
       "styles": [
         "ALLURE",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles de salon - salle a manger"
+        "Meubles de salon - salle a manger",
+        "Meubles meublants"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -11615,10 +11567,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "JORGEN",
         "Meubles de salon - salle à manger",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Meubles TV"
       ],
       "dimensionsCm": null,
       "availability": "out of stock",
@@ -11664,9 +11616,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises repas",
-        "EZRA"
+        "Chaises repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11735,6 +11687,7 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "POPY",
         "Tabourets"
       ],
@@ -11805,10 +11758,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "FABRIK",
         "Meubles meublants",
-        "Tables"
+        "Tables",
+        "Tables repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11907,7 +11860,7 @@
         "Chaises repas"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -13461,10 +13414,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "LINEA",
         "Meubles de salon - salle à manger",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Meubles TV"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -13704,7 +13657,7 @@
         "Assises",
         "BERYL",
         "Canapés fixes",
-        "exclu CCHEZVOUS1"
+        "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -13776,7 +13729,7 @@
         "Assises",
         "BERYL",
         "Canapés fixes",
-        "exclu CCHEZVOUS1"
+        "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -13800,7 +13753,7 @@
         "Assises",
         "BERYL",
         "Canapés fixes",
-        "exclu CCHEZVOUS1"
+        "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -13823,8 +13776,8 @@
       "styles": [
         "Assises",
         "BERYL",
-        "exclu CCHEZVOUS1",
-        "Fauteuils"
+        "Fauteuils",
+        "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -13847,8 +13800,8 @@
       "styles": [
         "Assises",
         "BERYL",
-        "exclu CCHEZVOUS1",
-        "Fauteuils"
+        "Fauteuils",
+        "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -14421,10 +14374,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "KAMALA",
         "Meubles meublants",
-        "Tables"
+        "Tables",
+        "Tables repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -14901,10 +14854,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "MAGIK",
         "Meubles de salon - salle à manger",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Meubles TV"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -14949,10 +14902,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "MAGIK",
         "Meubles de salon - salle à manger",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Meubles TV"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -15021,10 +14974,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "MAGIK",
         "Meubles bas",
-        "Meubles de salon - salle à manger"
+        "Meubles de salon - salle à manger",
+        "Meubles meublants"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -15051,7 +15004,7 @@
         "Tables repas"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -15262,9 +15215,9 @@
       "materials": [],
       "styles": [
         "CRUISE",
-        "exclu CCHEZVOUS1",
         "exclu GEFCO",
-        "exclu GLS"
+        "exclu GLS",
+        "Meubles meublants"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -15554,7 +15507,7 @@
         "SIROCCO"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -15596,10 +15549,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "LINEA",
         "Meubles bas",
-        "Meubles de salon - salle à manger"
+        "Meubles de salon - salle à manger",
+        "Meubles meublants"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -16031,7 +15984,7 @@
         "Assises",
         "BERYL",
         "Canapés fixes",
-        "exclu CCHEZVOUS1"
+        "Fauteuils - Canapés"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -16294,8 +16247,8 @@
       "styles": [
         "ALBA",
         "Assises",
-        "Chaises",
-        "Chaises repas"
+        "best-seller",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17302,8 +17255,8 @@
       "styles": [
         "Amenagement exterieur",
         "AZUR",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "Jardin"
       ],
       "dimensionsCm": null,
       "availability": "out of stock",
@@ -17375,7 +17328,7 @@
         "Assises",
         "Canapes convertibles",
         "CERVIONE",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17398,8 +17351,8 @@
       "styles": [
         "Assises",
         "Canapes fixes",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "Fauteuils - Canapes"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17422,8 +17375,8 @@
       "styles": [
         "Assises",
         "Canapes fixes",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "Fauteuils - Canapes"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17471,7 +17424,7 @@
         "Assises",
         "Canapes fixes",
         "CLEO",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17495,7 +17448,7 @@
         "Assises",
         "Canapes fixes",
         "CLEO",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17519,7 +17472,7 @@
         "Assises",
         "Canapes fixes",
         "CLEO",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17543,7 +17496,7 @@
         "Assises",
         "Canapes fixes",
         "CLEO",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17663,7 +17616,7 @@
         "Assises",
         "Canapes fixes",
         "CLEO",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17687,7 +17640,7 @@
         "Assises",
         "Canapes fixes",
         "CLEO",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -17853,9 +17806,9 @@
       "materials": [],
       "styles": [
         "ANTON",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -18165,9 +18118,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises hautes",
-        "Famiroot"
+        "Chaises hautes"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -18189,9 +18142,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises hautes",
-        "Famiroot"
+        "Chaises hautes"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -18243,30 +18196,6 @@
       ],
       "dimensionsCm": null,
       "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739901034836",
-      "store": "zago",
-      "title": "Bibliothèque chêne naturel",
-      "description": "On connaissait l' étagère Grayson en métal noir et en coloris laiton, découvrez la bibliothèque Grayson sous une association de bois et de métal. En effet, on adore les quelques touches de chêne qui apportent de la chaleur à ce meuble et à votre intérieur. Sa hauteur de 180cm est idéale pour exposer vos objets de décorations, tels que des vases, des bougies ou autres accessoires. Vous pouvez égale",
-      "category": "bibliotheque",
-      "rawCategory": "Meubles meublants > Meubles de salon - salle à manger > Bibliothèques et étagères",
-      "price": 479.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/bibliotheque-chene-naturel-et-metal-noir-180-cm-grayson-21352",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_cb1c5541-f0d4-40e3-a665-1dc3f1242308.jpg?v=1734524530",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Bibliotheques et etageres",
-        "Famiroot",
-        "GRAYSON",
-        "Meubles de salon - salle a manger"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -18454,8 +18383,8 @@
       "styles": [
         "ADA",
         "Assises",
-        "Chaises",
-        "Chaises hautes"
+        "best-seller",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -18650,7 +18579,7 @@
         "Meubles meublants"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -18812,10 +18741,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "Literie",
-        "Matelas"
+        "Matelas",
+        "Matelas - surmatelas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -19053,9 +18982,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises repas",
-        "Famiroot"
+        "Chaises repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -19102,8 +19031,8 @@
       "styles": [
         "ALLURE",
         "Bibliotheques et etageres",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "Meubles de salon - salle a manger"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -19226,7 +19155,7 @@
         "Tapis"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -19245,9 +19174,9 @@
       "materials": [],
       "styles": [
         "ANTON",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -19390,8 +19319,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "Chaises",
-        "Chaises repas"
+        "best-seller",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -19989,9 +19918,9 @@
       "materials": [],
       "styles": [
         "ALLURE",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -20013,9 +19942,9 @@
       "materials": [],
       "styles": [
         "ALLURE",
-        "exclu CCHEZVOUS1",
         "exclu GLS",
-        "Famiroot"
+        "Famiroot",
+        "Meubles bas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -20733,9 +20662,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "best-sellers",
-        "Chaises",
-        "Chaises repas"
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -20876,10 +20805,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "LINEA",
-        "Meubles de salon - salle a manger"
+        "Meubles de salon - salle a manger",
+        "Meubles meublants"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -20900,10 +20829,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "LINEA",
-        "Meubles de salon - salle a manger"
+        "Meubles de salon - salle a manger",
+        "Meubles hauts"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -20925,9 +20854,9 @@
       "materials": [],
       "styles": [
         "best-sellers",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "LINEA"
+        "LINEA",
+        "Meubles bas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21122,31 +21051,7 @@
         "Luminaires"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738504134996",
-      "store": "zago",
-      "title": "Lampe à poser blanche en verre, cuivre et fer",
-      "description": "Découvrez cette petite lampe à poser. L'alliance du fer peint avec le verre et le cuivre associés à sa forme originale lui donne un côté élégant. Livrée avec une ampoule (G9 LED) elle sera directement opérationnelle. Vous pourrez facilement l'intégrer dans toutes les pièces de la maison que ce soit dans le séjour, la chambre, le bureau ou une entrée . Elle apportera de l'élégance à un intérieur mo",
-      "category": "lampe_table",
-      "rawCategory": "Décoration > Luminaires > Lampes à poser",
-      "price": 47.6,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/lampe-sur-socle-noir-arch-18648",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/1238c2fa60a67991067f196e11a80d05.jpg?v=1739266256",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "ARCH",
-        "Decoration",
-        "Famiroot",
-        "Lampes a poser"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -21214,8 +21119,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "best-sellers",
-        "Chaises"
+        "best-seller",
+        "best-sellers"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21238,8 +21143,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "best-sellers",
-        "Chaises"
+        "best-seller",
+        "best-sellers"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21286,8 +21191,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "Chaises",
-        "Chaises repas"
+        "best-seller",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21362,7 +21267,7 @@
         "Chaises repas"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -21452,10 +21357,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "HIGHLAND",
-        "Meubles bas"
+        "Meubles bas",
+        "Meubles de salon - salle a manger"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21483,30 +21388,6 @@
       ],
       "dimensionsCm": null,
       "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738384695636",
-      "store": "zago",
-      "title": "Table basse rectangulaire",
-      "description": "La c ollection Woody adopte la tendance de l' upcycling avec son teck recyclé. Cette table basse propose des dimensions confortables de 120 cm de longueur, 60 cm de profondeur et 43 cm de hauteur . Elle prendra place dans une décoration chaleureuse et authentique. Pour obtenir une décoration bohème chic ultra tendance associez-la à d'autres matières naturelles comme le rotin ou du linge de maison ",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants > Tables > Tables basses",
-      "price": 149.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-basse-rectangulaire-teck-recycle-et-metal-120-cm-woody-18453",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_145ef4f1-fca2-4e23-b379-81bee454ede4.jpg?v=1734473379",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "Meubles meublants",
-        "Tables",
-        "Tables basses"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -21647,7 +21528,7 @@
         "Assises",
         "BERYL",
         "Canapes fixes",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21671,7 +21552,7 @@
         "Assises",
         "BERYL",
         "Canapes fixes",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21694,8 +21575,8 @@
       "styles": [
         "Assises",
         "BERYL",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "Fauteuils"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21718,8 +21599,8 @@
       "styles": [
         "Assises",
         "BERYL",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "Fauteuils"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21815,7 +21696,7 @@
         "Assises",
         "BERYL",
         "Canapes fixes",
-        "exclu CCHEZVOUS1"
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21909,33 +21790,9 @@
       "materials": [],
       "styles": [
         "Bibliotheques et etageres",
-        "exclu CCHEZVOUS1",
-        "EXPO",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738252706132",
-      "store": "zago",
-      "title": "Bout de canapé 40 cm",
-      "description": "Vous aimerez à coup sûr ce bout de canapé en métal Expo avec ses allures chics et minimalistes, qui lui permet d’intégrer tous les styles déco. On aime ses lignes graphiques, simples et épurées, qui donneront une touche contemporaine à votre intérieur. Vous pourrez le marier à du mobilier en bois brut dans un esprit loft, mais aussi avec du Kubu pour moderniser une atmosphère bohème. En associatio",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants > Tables > Bouts de canapé",
-      "price": 89,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/bout-de-canape-en-metal-design-contemporain-h35-cm-expo-17286",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_e0905605-4b18-43e8-b562-508b2ceb6928.jpg?v=1734467157",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Bouts de canape",
         "EXPO",
         "Famiroot",
-        "Meubles meublants"
+        "Meubles de salon - salle a manger"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -22144,10 +22001,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "MANHATTAN",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -22312,10 +22169,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "exclu GEFCO",
         "exclu GLS",
-        "Famiroot"
+        "Famiroot",
+        "MANHATTAN"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -22360,10 +22217,10 @@
       "colors": [],
       "materials": [],
       "styles": [
-        "exclu CCHEZVOUS1",
         "Famiroot",
         "MANHATTAN",
-        "Meubles meublants"
+        "Meubles meublants",
+        "Tables"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -22409,9 +22266,9 @@
       "materials": [],
       "styles": [
         "best-sellers",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "MANHATTAN"
+        "MANHATTAN",
+        "Meubles bas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -22433,9 +22290,9 @@
       "materials": [],
       "styles": [
         "Consoles",
-        "exclu CCHEZVOUS1",
         "Famiroot",
-        "MANHATTAN"
+        "MANHATTAN",
+        "Meubles de salon - salle a manger"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -22866,8 +22723,8 @@
       "styles": [
         "best-sellers",
         "Bibliotheques et etageres",
-        "exclu CCHEZVOUS1",
-        "Famiroot"
+        "Famiroot",
+        "MANHATTAN"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
