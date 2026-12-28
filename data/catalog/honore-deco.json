@@ -1,6 +1,6 @@
 {
   "store": "honore-deco",
-  "updatedAt": "2026-12-21T11:28:58.652Z",
+  "updatedAt": "2026-12-28T12:46:32.562Z",
   "feedType": "shopify",
   "products": [
     {
@@ -924,7 +924,7 @@
       "price": 1865,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/banquette-croisette-velours-milleraies",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/12.png?v=1775208491",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/259.jpg?v=1798018818",
       "brand": "Honoré Déco",
       "colors": [],
       "materials": [],
@@ -948,7 +948,7 @@
       "price": 3250,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/canape-croisette-velours-milleraies-xl",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/2_d5db671d-edd9-43cf-a56f-bdbed6b0d1e2.png?v=1775207357",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/262.jpg?v=1798018894",
       "brand": "Honoré Déco",
       "colors": [],
       "materials": [],
@@ -972,7 +972,7 @@
       "price": 2200,
       "currency": "EUR",
       "url": "https://honoredeco.com/products/canape-croisette-velours-milleraies",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/8_50ad840d-dd0a-454f-8370-bf8227acfc80.png?v=1775209087",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0412/7811/1901/files/260.jpg?v=1798018860",
       "brand": "Honoré Déco",
       "colors": [],
       "materials": [],
@@ -4610,7 +4610,7 @@
         "spo-disabled"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {

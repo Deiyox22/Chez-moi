@@ -1,8 +1,50 @@
 {
   "store": "harto",
-  "updatedAt": "2026-12-21T11:28:55.317Z",
+  "updatedAt": "2026-12-28T12:46:30.082Z",
   "feedType": "shopify",
   "products": [
+    {
+      "id": "harto-9503358550280",
+      "store": "harto",
+      "title": "Tapis Ines gris 170x240cm, Laine de Nouvelle-Zélande",
+      "description": "Le tapis Inès 170x240 cm gris, en pure laine de Nouvelle-Zélande, se distingue par ses formes audacieuses et ses reliefs. Tufté à la main.",
+      "category": "tapis",
+      "rawCategory": "TAPIS",
+      "price": 300,
+      "currency": "EUR",
+      "url": "https://harto.fr/products/ines-tapis-gris",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_81642b8c-90f3-49de-8a73-e469c0b7975f.png?v=1730880808",
+      "brand": "Hartô",
+      "colors": [],
+      "materials": [],
+      "styles": [
+        "Inès"
+      ],
+      "dimensionsCm": null,
+      "availability": "out of stock",
+      "source": "feed"
+    },
+    {
+      "id": "harto-9502608163080",
+      "store": "harto",
+      "title": "Table basse Camille L38, Chêne naturel",
+      "description": "La table basse Camille L38 en chêne naturel allie élégance et modularité. Son design fluide et raffiné s'adapte à tout salon. Par Guillaume Delvigne.",
+      "category": "table_basse",
+      "rawCategory": "TABLE BASSE",
+      "price": 597,
+      "currency": "EUR",
+      "url": "https://harto.fr/products/camille-table-basse-l38-chene",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_fc31027b-b253-4344-bcb8-d819fc1ed6b0.png?v=1730739219",
+      "brand": "Hartô",
+      "colors": [],
+      "materials": [],
+      "styles": [
+        "Camille"
+      ],
+      "dimensionsCm": null,
+      "availability": "in stock",
+      "source": "feed"
+    },
     {
       "id": "harto-12108510920968",
       "store": "harto",
@@ -1412,34 +1454,13 @@
       "source": "feed"
     },
     {
-      "id": "harto-9502752243976",
-      "store": "harto",
-      "title": "Table basse Eugénie 70cm, chêne naturel, métal gris ardoise mat",
-      "description": "La table basse ronde Eugénie 70 cm, deux plateaux en chêne naturel et structure en métal gris ardoise, associe élégance et fonctionnalité.",
-      "category": "table_basse",
-      "rawCategory": "TABLE BASSE",
-      "price": 450,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/eugenie-table-basse-70-chene-gris-ardoise-mat",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_d7c77106-7010-465f-9cda-7e214b7daad2.png?v=1742206040",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Eugénie"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
       "id": "harto-9502769905928",
       "store": "harto",
       "title": "Table basse Eugénie 70cm, chêne teinté noir, métal noir mat",
       "description": "La table basse Eugénie 70 cm réunit deux plateaux ronds en chêne teinté noir et une structure en métal noir courbé, légère et aérienne.",
       "category": "table_basse",
       "rawCategory": "TABLE BASSE",
-      "price": 450,
+      "price": 270,
       "currency": "EUR",
       "url": "https://harto.fr/products/eugenie-table-basse-70-chene-teinte-noir-noir-mat",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_4f5d2b09-eac2-4d20-8fba-ce1e137f92b2.png?v=1730842820",
@@ -1460,7 +1481,7 @@
       "description": "La table basse ronde Eugénie 90 cm, deux plateaux en chêne naturel et structure en métal gris ardoise, allie légèreté et fonctionnalité.",
       "category": "table_basse",
       "rawCategory": "TABLE BASSE",
-      "price": 520,
+      "price": 312,
       "currency": "EUR",
       "url": "https://harto.fr/products/eugenie-table-basse-90-chene-gris-ardoise-mat",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_46bc703c-c82e-4a8c-9d34-868541aa884e.png?v=1730841661",
@@ -1523,7 +1544,7 @@
       "description": "La table basse Eugénie 90 cm réunit deux plateaux ronds en chêne teinté noir et une structure en métal noir courbé, légère et aérienne.",
       "category": "table_basse",
       "rawCategory": "TABLE BASSE",
-      "price": 520,
+      "price": 312,
       "currency": "EUR",
       "url": "https://harto.fr/products/eugenie-table-basse-90-chene-teinte-noir-noir-mat",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_d78b9107-4e17-4541-80c3-b8931e9c6e09.png?v=1730843757",
@@ -1535,27 +1556,6 @@
       ],
       "dimensionsCm": null,
       "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "harto-9502894260488",
-      "store": "harto",
-      "title": "Buffet Gabin 122cm, chêne naturel, métal gris ardoise mat",
-      "description": "Le buffet Gabin 122 cm en chêne naturel et métal gris ardoise est idéal pour les petits espaces. Ses passe-câbles le transforment en banc TV.",
-      "category": "buffet",
-      "rawCategory": "RANGEMENT",
-      "price": 654,
-      "currency": "EUR",
-      "url": "https://harto.fr/products/gabin-buffet-122-chene-gris-ardoise",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_a9a3de52-2637-4063-88b8-f0e3e8468ab3.png?v=1730858415",
-      "brand": "Hartô",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Gabin"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -2279,7 +2279,7 @@
       "description": "Le chevet mural Suzon en chêne allie style et praticité : tiroirs en laiton brossé, grande niche pour vos livres et poignées en cuir.",
       "category": "chevet",
       "rawCategory": "CHEVET",
-      "price": 450,
+      "price": 270,
       "currency": "EUR",
       "url": "https://harto.fr/products/suzon-chevet-mural-chene-laiton",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0885/9231/8728/files/getpubthumb_bf2398c5-09f1-4df9-b4b3-a25a4b5d813e.png?v=1727816363",

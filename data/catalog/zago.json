@@ -1,6 +1,6 @@
 {
   "store": "zago",
-  "updatedAt": "2026-12-21T12:19:48.325Z",
+  "updatedAt": "2026-12-28T13:16:35.626Z",
   "feedType": "shopify",
   "products": [
     {
@@ -190,30 +190,6 @@
         "Chaises",
         "Chaises hautes",
         "quantity-discount"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11784002765140",
-      "store": "zago",
-      "title": "Chaise snack tissu taupe",
-      "description": "Laissez-vous séduire par la chaise plan de travail POLKA en tissu , entre raffinement et simplicité. Son revêtement en tissu strié s'accorde parfaitement avec ses 4 pieds en chêne massif et son repose-pied en métal noir . Son dossier haut est également un élément distinctif et apporte encore plus de confort. Disponible en 5 coloris : noir, écru, vert foncé, cognac et taupe . La chaise POLKA vous p",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises hautes",
-      "price": 99,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-snack-tissu-taupe-polka-22610",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/polka-chaplan074__ps_02.jpg?v=1737049222",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises hautes",
-        "POLKA"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3057,7 +3033,8 @@
       "styles": [
         "Assises",
         "Chaises",
-        "Chaises repas"
+        "Chaises repas",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3103,7 +3080,8 @@
       "styles": [
         "Assises",
         "Chaises",
-        "Chaises repas"
+        "Chaises repas",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3517,7 +3495,8 @@
       "styles": [
         "Assises",
         "Fauteuils",
-        "Fauteuils - Canapés"
+        "Fauteuils - Canapés",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3540,7 +3519,8 @@
       "styles": [
         "Assises",
         "Fauteuils",
-        "Fauteuils - Canapés"
+        "Fauteuils - Canapés",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3563,7 +3543,8 @@
       "styles": [
         "Assises",
         "Fauteuils",
-        "Fauteuils - Canapés"
+        "Fauteuils - Canapés",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3586,7 +3567,8 @@
       "styles": [
         "Assises",
         "Fauteuils",
-        "Fauteuils - Canapés"
+        "Fauteuils - Canapés",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3609,7 +3591,8 @@
       "styles": [
         "Assises",
         "Fauteuils",
-        "Fauteuils - Canapés"
+        "Fauteuils - Canapés",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -3632,7 +3615,8 @@
       "styles": [
         "Assises",
         "Fauteuils",
-        "Fauteuils - Canapés"
+        "Fauteuils - Canapés",
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4378,54 +4362,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11739287978324",
-      "store": "zago",
-      "title": "Table repas 110cm avec allonge chêne noir",
-      "description": "Craquez pour notre table ronde en chêne plaqué. Cette table 110 cm ronde offre un moment de convivialité entre les personnes assises autour de son plateau. Équipée d'une allonge de 60 cm, elle permet de recevoir du monde tout en optimisant la place au quotidien. On apprécie la solidité de cette pièce, notamment ces pieds en chêne naturel qui apportent une super stabilité. Cette table est proposéê ",
-      "category": "table_repas",
-      "rawCategory": "Meubles meublants > Tables > Tables repas",
-      "price": 521.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-repas-ronde-110cm-extensible-chene-noir-twist-twist-trd01",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_1aa274b3-8785-4ba2-8830-08e504a60152.jpg?v=1734507383",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "Meubles meublants",
-        "Tables",
-        "Tables repas"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738580779348",
-      "store": "zago",
-      "title": "Table basse rectangulaire",
-      "description": "Faites place à notre nouvelle collection 'Linea' et succombez à ses lignes vertigineuses en plongeant votre intérieur dans une autre dimension. Mélange d' Art déco et de Contemporain , on aime son style à la fois décalé et novateur qui laisse place à un mobilier de caractère et un design unique signé Zago. Offrez une touche déco raffinée à votre salon avec cette table basse rectangulaire 120 cm pl",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants > Tables > Tables basses",
-      "price": 311.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-basse-rectangulaire-120-cm-plaque-chene-linea-18840",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_0bf2138a-7788-4ae3-933a-fe9101c0362e.jpg?v=1734481252",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "LINEA",
-        "Meubles meublants",
-        "Tables"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11783959183700",
       "store": "zago",
       "title": "Table basse 110cm",
@@ -4446,31 +4382,7 @@
         "Tables basses"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739662975316",
-      "store": "zago",
-      "title": "Sommier 160 x 200 cm ISIS",
-      "description": "Ce sommier de 20 cm de haut est particulièrement élégant avec son revêtement en tissu gris froncé qui assure la stabilité du matelas sans pour autant nuir à sa ventilation. Outre son confort, on apprécie les pieds en wengé noir de 8x8cm qui sont fournis. Vous pourrez l'accompagner d'une tête de lit en bois, en kubu ou en tissu de notre site. Notre sélection de matelas viendra aussi compléter si be",
-      "category": "lit",
-      "rawCategory": "Literie > Sommiers > Sommiers",
-      "price": 399,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/sommier-a-lattes-160-x-200cm-pieds-wenge-isis-som-isis160200",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_99bd224d-c3e2-468b-98e8-cd1018e53280.jpg?v=1734516907",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "ISIS",
-        "Literie",
-        "Sommiers"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -4492,54 +4404,6 @@
         "LOFT",
         "Meubles de salon - salle a manger",
         "Meubles hauts"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11740313223508",
-      "store": "zago",
-      "title": "Fauteuil outdoor aluminium beige",
-      "description": "Profitez pleinement de votre extérieur avec ce fauteuil repas d'extérieur en aluminium beige . Ce mélange de matières rend cette chaise avec accoudoirs très design ! La structure et le piètement sont en aluminium blanc, recouvert d'une protection pour une meilleure résistance contre les intempéries . L'assise et le dossier sont en PVC et polyester et les accoudoirs sont en teck massif naturel 100%",
-      "category": "canape",
-      "rawCategory": "Assises > Fauteuils - Canapés > Fauteuils",
-      "price": 111.3,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/fauteuil-outdoor-aluminium-blanc-azur-21675",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_16e83e03-9137-4a5b-acd5-da010d57d873.jpg?v=1734538159",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "AZUR",
-        "Famiroot",
-        "Fauteuils"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739906441556",
-      "store": "zago",
-      "title": "Fauteuil tissu effet daim marron foncé",
-      "description": "Découvrez ce superbe fauteuil Aston . On adore son style minimaliste, avec sa structure en métal noir, fine et discrète. Il offre un maximum de confort grâce à ses accoudoirs. Ce fauteuil très confortable vous permettra de passer de long repas en famille ou entre ami(e)s. Son style fait sensation dans un intérieur. Démarquez-vous avec cette chaise au style légèrement vintage, notamment avec son ve",
-      "category": "canape",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 83.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/fauteuil-tissu-effet-daim-marron-fonce-aston-aston-cha072",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_a7255413-37bd-4d48-b415-a81b7733aa96.jpg?v=1734524808",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "ASTON",
-        "Chaises",
-        "Chaises repas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4612,54 +4476,6 @@
         "Coussins",
         "Decoration",
         "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11783992017236",
-      "store": "zago",
-      "title": "Chaise repas velours noir",
-      "description": "Découvrez la chaise YATA en velours , le mélange parfait d'élégance et de confort pour votre espace repas. Avec son revêtement en velours somptueux, cette chaise est une invitation à la détente. Doux au toucher, elle ajoute une touche de sophistication à votre intérieur. Disponible dans une gamme de couleurs tendance, dont le noir , l'ocre , le gris clair et le gris bleu , la chaise YATA s'adapte ",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 77.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-repas-velours-noir-22401",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/yata-cha01__ps_01.jpg?v=1737048598",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises repas",
-        "YATA"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11783989952852",
-      "store": "zago",
-      "title": "Chaise repas velours ocre",
-      "description": "Découvrez la chaise YATA en velours , le mélange parfait d'élégance et de confort pour votre espace repas. Avec son revêtement en velours somptueux, cette chaise est une invitation à la détente. Doux au toucher, elle ajoute une touche de sophistication à votre intérieur. Disponible dans une gamme de couleurs tendance, dont le noir , l'ocre , le gris clair et le gris bleu , la chaise YATA s'adapte ",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 77.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-repas-velours-ocre-22400",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/yata-cha057__ps_01.jpg?v=1737048473",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises repas",
-        "YATA"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4756,54 +4572,6 @@
         "Meubles bas",
         "Meubles de salon - salle a manger",
         "Meubles meublants"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738289537364",
-      "store": "zago",
-      "title": "Bout de canapé 1 tiroir",
-      "description": "On craque pour ce bout de canapé Helix au style chic minimaliste ! Son atout charme ? Des lignes épurées, mises en valeur par des matières contemporaines : son plateau en verre trempé s'associe avec brio à son piétement géométrique en métal époxy noir. Pratique, elle est dotée d'un tiroir en plaqué noyer (dimensions internes L32,5 x P33,5 x H7 cm), vous apportant ainsi un petit espace de rangement",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants > Tables > Bouts de canapé",
-      "price": 149.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/bout-de-canape-en-metal-verre-et-plaquage-noyer-1-tiroir-helix-17586",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_f1696380-372c-4e7d-a2ed-0f4bf6e364cd.jpg?v=1734469312",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Bouts de canape",
-        "Famiroot",
-        "HELIX",
-        "Meubles meublants"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738197262676",
-      "store": "zago",
-      "title": "Chaise repas gris clair",
-      "description": "Cette jolie chaise en tissu et piétement chêne est le must-have des amateurs de décoration d'intérieur contemporaine ou scandinave. Elle apportera à coup sûr du cachet à votre cuisine, ou à votre salle à manger, gràce à ses allures élégantes, sobres et modernes. En effet, avec des pieds effilés en bois de chêne naturel et un croisillon noir en métal, cette chaise pleine de charme et d'audace a tou",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 65.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-de-repas-en-tissu-gris-clair-et-pieds-chene-may-16373",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/90eabea2340ede97e9ce46cfadea3846.jpg?v=1742301859",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises repas",
-        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -4998,7 +4766,7 @@
         "TIMI"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -5046,7 +4814,7 @@
         "TIMI"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -5478,7 +5246,7 @@
         "RUBIK"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -5502,7 +5270,7 @@
         "RUBIK"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -5526,7 +5294,7 @@
         "RUBIK"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -5838,7 +5606,7 @@
         "Poufs"
       ],
       "dimensionsCm": null,
-      "availability": "out of stock",
+      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -7282,30 +7050,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-15068475064660",
-      "store": "zago",
-      "title": "Table basse D60 en verre beige mat",
-      "description": "La table basse D60 en verre incarne parfaitement l'équilibre entre design contemporain et élégance minimaliste. Son plateau en verre trempé transparent de 8 mm assure à la fois solidité et légèreté visuelle, laissant toute la place à son piètement sculptural en MDF. Sa finition mate beige apporte une touche douce et raffinée qui s'intègre harmonieusement dans tous les styles d'intérieur, du plus m",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants> Tables> Tables basses",
-      "price": 239,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-basse-d60-en-verre-beige-mat-trefle-tb60v022m",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/trefle-tb60v022m__ps_01.png?v=1775603752",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Meubles meublants",
-        "Tables",
-        "Tables basses",
-        "TREFLE"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-15068474835284",
       "store": "zago",
       "title": "Table basse D60 en verre vert de gris brillant",
@@ -7375,30 +7119,6 @@
       ],
       "dimensionsCm": null,
       "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-15068473295188",
-      "store": "zago",
-      "title": "Table basse D80 en verre vert mat",
-      "description": "La table basse D80 en verre mat séduit par son design contemporain et son allure minimaliste. Son large plateau en verre mat de 80 cm de diamètre apporte une sensation d'espace et de légèreté, tout en diffusant une esthétique douce et élégante. Associé à un pied en MDF laqué à la finition mate, son design sculptural crée une silhouette harmonieuse qui attire subtilement le regard. Avec une hauteur",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants> Tables> Tables basses",
-      "price": 259,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-basse-d80-en-verre-vert-mat-trefle-tb80v06m",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/trefle-tb80v06m__ps_01.png?v=1775603431",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Meubles meublants",
-        "Tables",
-        "Tables basses",
-        "TREFLE"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -7899,7 +7619,7 @@
         "Meubles meublants",
         "Tables",
         "Tables basses",
-        "WOODY"
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -8091,7 +7811,7 @@
         "Meubles meublants",
         "Tables",
         "Tables gigogne",
-        "WOODY"
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -8115,7 +7835,7 @@
         "Meubles meublants",
         "Tables",
         "Tables gigogne",
-        "WOODY"
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -10809,30 +10529,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11783999848788",
-      "store": "zago",
-      "title": "Chaise snack",
-      "description": "Chaise snacking SPIRIT hauteur plan de travail 65cm. En métal et en bois, elle arbore un style industriel et vintage.",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises hautes",
-      "price": 77.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-snack-metal-et-bois-spirit-22558",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/spirit-chaplan00__rq_00.webp?v=1739202903",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises hautes",
-        "quantity-discount"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11783997620564",
       "store": "zago",
       "title": "Chaise repas rouge pied chromé",
@@ -10992,9 +10688,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "BILLY",
-        "Chaises",
-        "Chaises repas"
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11337,30 +11033,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11739663401300",
-      "store": "zago",
-      "title": "Sommier coffre 160 x 200 HARIS",
-      "description": "Quoi de plus pratique qu'un lit coffre pour ranger couettes et vêtements à l'abri de la poussière et ainsi gagner de l'espace. Ce sommier à lattes en bois est recouvert d'un tissu respirable pour laisser passer l'air et assurer sa ventilation, tout en vous garantissant une bonne stabilité du matelas. On aime son élégance et la qualité des finitions. En effet les matériaux sont de belle qualité et ",
-      "category": "lit",
-      "rawCategory": "Literie > Sommiers > Sommiers",
-      "price": 999,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/sommier-coffre-160-x-200-gris-fonce-haris-21139",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_b4cd9812-4c31-44c0-91e3-a3199f20dde0.jpg?v=1734516961",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "HARIS",
-        "Literie",
-        "Sommiers"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11740004811092",
       "store": "zago",
       "title": "Table repas 180 cm",
@@ -11472,9 +11144,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "Chaises",
-        "Chaises hautes",
-        "MOSS"
+        "Chaises hautes"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -11714,30 +11386,6 @@
         "Chaises",
         "Chaises hautes",
         "ESMEE"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11783959085396",
-      "store": "zago",
-      "title": "Banc tissu effet laine bouclette écru",
-      "description": "Baignez dans une ambiance de douceur et de raffinement avec le banc en tissu effet laine bouclette Popy . Son revêtement en tissu effet laine bouclette évoque une sensation de chaleur et de cocooning . Sa texture duveteuse apporte un charme intemporel à ce banc. Avec une longueur de 100cm, ce banc est parfait pour les espaces modernes où chaque centimètre compte. Que ce soit dans votre entrée , vo",
-      "category": "",
-      "rawCategory": "Assises > Autres types d'assises > Bancs",
-      "price": 51,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/banc-tissu-effet-laine-bouclette-ecru-popy-22188",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/popy-banc021m__ps_01-1.png?v=1737713255",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Autres types d'assises",
-        "Bancs",
-        "POPY"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -12074,30 +11722,6 @@
         "JORDI",
         "Tabourets",
         "Tabourets hauts"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11784012693844",
-      "store": "zago",
-      "title": "Fauteuil noir en PU",
-      "description": "Comment ne pas succomber au charme de cette chaise accoudoirs KYO ? Design travaillé, courbes légères et harmonieuses , c'est la pièce qu'il faut absolument dans votre intérieur. Un must-have de la saison chez Zago. Son piètement est en noyer plaqué ce qui accentue d'avantage le coté vintage de la chaise. Son assise se compose de plusieurs parties : une partie basse en noyer sur lequel repose une ",
-      "category": "fauteuil",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 94.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/fauteuil-noir-en-pu-22721",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/kyo-faut01pu__ps_01.jpg?v=1737049810",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises repas",
-        "KYO"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -12484,7 +12108,7 @@
         "Tables basses"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -13664,30 +13288,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11783997718868",
-      "store": "zago",
-      "title": "Pouf outdoor en acacia",
-      "description": "Le pouf outdoor BENN est un incontournable pour ceux qui veulent ajouter une touche de confort et d'élégance à leur espace extérieur. En acacia , ce joli pouf carré est idéalement placé aux côtés des fauteuils du même nom, de la table basse ou du bout de canapé. Le design épuré du pouf, associé à ses coussins gris, crée un design intemporel. Que votre espace extérieur ait un style bohème, contempo",
-      "category": "pouf",
-      "rawCategory": "Aménagement extérieur > Jardin > Mobilier extérieur",
-      "price": 151.6,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/pouf-outdoor-en-acacia-benn-22512",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/benn-pouf091__ps_01.jpg?v=1737048934",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Aménagement extérieur",
-        "BENN",
-        "Jardin",
-        "Mobilier extérieur"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11783997456724",
       "store": "zago",
       "title": "Fauteuil outdoor en acacia",
@@ -14353,7 +13953,7 @@
         "Assises",
         "Chaises",
         "Chaises hautes",
-        "YATA"
+        "VENTEPRIVEE40"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -14378,54 +13978,6 @@
         "Meubles meublants",
         "Tables",
         "Tables repas"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11783990739284",
-      "store": "zago",
-      "title": "Pouf tissu bouclette bleu foncé",
-      "description": "Vous souhaitez compléter votre espace de vie pour être confortablement installé ? Découvrez le pouf en petite bouclette MELKI . Disponible en 2 couleurs : bleu foncé ou gris clair . Ce pouf apporte une touche de douceur à votre décoration. Sa texture douce crée une ambiance cocooning , tandis que son design capitonné ajoute une note d'élégance. Ce pouf est parfait pour se détendre en fin de journé",
-      "category": "pouf",
-      "rawCategory": "Assises > Autres types d'assises > Poufs",
-      "price": 227.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/pouf-tissu-bouclette-bleu-fonce-22396",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/melki-pouf042__ps_02.jpg?v=1737048511",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Autres types d'assises",
-        "MELKI",
-        "Poufs"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11783989887316",
-      "store": "zago",
-      "title": "Pouf tissu bouclette gris clair",
-      "description": "Vous souhaitez compléter votre espace de vie pour être confortablement installé ? Découvrez le pouf en petite bouclette MELKI . Disponible en 2 couleurs : bleu foncé ou gris clair . Ce pouf apporte une touche de douceur à votre décoration. Sa texture douce crée une ambiance cocooning , tandis que son design capitonné ajoute une note d'élégance. Ce pouf est parfait pour se détendre en fin de journé",
-      "category": "pouf",
-      "rawCategory": "Assises > Autres types d'assises > Poufs",
-      "price": 227.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/pouf-tissu-bouclette-gris-clair-22395",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/melki-pouf091__ps_02.jpg?v=1737048470",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Autres types d'assises",
-        "MELKI",
-        "Poufs"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -15600,7 +15152,7 @@
         "Consoles",
         "Meubles de salon - salle à manger",
         "Meubles meublants",
-        "WOODY"
+        "VENTEPRIVEE20"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -15985,30 +15537,6 @@
         "BERYL",
         "Canapés fixes",
         "Fauteuils - Canapés"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11783935885652",
-      "store": "zago",
-      "title": "Tête de lit 80cm IZAR gris foncé",
-      "description": "Craquez pour cette jolie tête de lit intemporelle en tissu gris foncé. Sobre et élégante, elle trouvera sa place dans tous les styles d'intérieur. Fabriquée en europe avec des matériaux de qualité, elle est faite pour durer dans le temps. Elle existe en différentes tailles afin de compléter votre sommier ou l'un des nôtres. Vous pourrez ainsi, au choix, disposer de cette tête de lit que votre lit ",
-      "category": "tete_de_lit",
-      "rawCategory": "Meubles meublants > Meubles de chambre > Têtes de lit",
-      "price": 149,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/tete-de-lit-80cm-izar-gris-fonce-21911",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/tet-izar80__ps_02.jpg?v=1737044883",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "IZAR",
-        "Meubles de chambre",
-        "Meubles meublants",
-        "Têtes de lit"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -16951,30 +16479,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11740417655124",
-      "store": "zago",
-      "title": "Fauteuil lounge outdoor métal vert foncé",
-      "description": "Créez un espace d'extérieur d'exception avec ce fauteuil lounge en métal de la collection Opus. Tout en métal, il est d'une grande robustesse et restera à vos côtés de nombreuses années et étés. Il est recouvert d'une finition en poudre qui le protège contre les intempéries et la corrosion . Ce fauteuil se décline en taupe, beige et vert foncé . Des couleurs qui feront sensation dans un jardin, un",
-      "category": "canape",
-      "rawCategory": "Assises > Fauteuils - Canapés > Fauteuils",
-      "price": 189.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/fauteuil-lounge-outdoor-metal-vert-fonce-opus-21715",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_b87caf0a-9f9e-4bec-841e-a29625294603.jpg?v=1734539903",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Famiroot",
-        "Fauteuils",
-        "Fauteuils - Canapes"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11740415721812",
       "store": "zago",
       "title": "Fauteuil lounge outdoor métal beige",
@@ -16985,30 +16489,6 @@
       "currency": "EUR",
       "url": "https://www.zago-store.com/products/fauteuil-lounge-outdoor-metal-beige-opus-21714",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_180bd924-26c0-44c5-9de9-9b307c4398c3.jpg?v=1734539857",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Famiroot",
-        "Fauteuils",
-        "Fauteuils - Canapes"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11740414345556",
-      "store": "zago",
-      "title": "Fauteuil lounge outdoor métal taupe",
-      "description": "Créez un espace d'extérieur d'exception avec ce fauteuil lounge en métal de la collection Opus. Tout en métal, il est d'une grande robustesse et restera à vos côtés de nombreuses années et étés. Il est recouvert d'une finition en poudre qui le protège contre les intempéries et la corrosion . Ce fauteuil se décline en taupe, beige et vert foncé . Des couleurs qui feront sensation dans un jardin, un",
-      "category": "canape",
-      "rawCategory": "Assises > Fauteuils - Canapés > Fauteuils",
-      "price": 189.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/fauteuil-lounge-outdoor-metal-taupe-opus-21713",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_f76597f8-ae49-4f29-a7df-4a2ea93f8c5c.jpg?v=1734539811",
       "brand": "ZAGO STORE",
       "colors": [],
       "materials": [],
@@ -17167,30 +16647,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11740334719316",
-      "store": "zago",
-      "title": "Pouf outdoor bleu foncé",
-      "description": "Comment ne pas résister à ce pouf d'extérieur imprimé feuilles de la collection Azur ! Avec sa palette de couleurs inspirée des plages, ce pouf nous emmène tout droit en vacances. L'imprimé feuille se marie parfaitement avec le bleu foncé, bleu turquoise ou jaune citron . Créer une ambiance estivale sur une terrasse ou un balcon n'a jamais été aussi simple. Osez le mix and match et associez les di",
-      "category": "pouf",
-      "rawCategory": "Assises > Autres types d'assises > Poufs",
-      "price": 62.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/pouf-outdoor-bleu-fonce-azur-21683",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_14a2c00c-77ef-43bc-8d23-e90ed7bb6341.jpg?v=1734538546",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Autres types d'assises",
-        "AZUR",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11740332327252",
       "store": "zago",
       "title": "Pouf outdoor bleu turquoise",
@@ -17201,30 +16657,6 @@
       "currency": "EUR",
       "url": "https://www.zago-store.com/products/pouf-outdoor-bleu-turquoise-azur-21682",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_c863630c-4f1b-4448-b61a-84b3ece46bde.jpg?v=1734538502",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Autres types d'assises",
-        "AZUR",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11740329738580",
-      "store": "zago",
-      "title": "Pouf outdoor jaune citron",
-      "description": "Comment ne pas résister à ce pouf d'extérieur imprimé feuilles de la collection Azur ! Avec sa palette de couleurs inspirée des plages, ce pouf nous emmène tout droit en vacances. L'imprimé feuille se marie parfaitement avec le bleu foncé, bleu turquoise ou jaune citron . Créer une ambiance estivale sur une terrasse ou un balcon n'a jamais été aussi simple. Osez le mix and match et associez les di",
-      "category": "pouf",
-      "rawCategory": "Assises > Autres types d'assises > Poufs",
-      "price": 62.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/pouf-outdoor-jaune-citron-azur-21681",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_d68a6fdd-5518-41d8-986d-008135caaa71.jpg?v=1734538451",
       "brand": "ZAGO STORE",
       "colors": [],
       "materials": [],
@@ -17260,30 +16692,6 @@
       ],
       "dimensionsCm": null,
       "availability": "out of stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11740318761300",
-      "store": "zago",
-      "title": "Chaise repas outdoor plastique recyclé blanc",
-      "description": "Aménagez votre extérieur avec goût avec la chaise repas Azur en plastique blanc ! Son design épuré a été travaillé avec attention. Le plastique blanc et le bois de son piètement se marient à la perfection pour donner à cette chaise des allures naturelles, voire scandinaves . Confortable grâce à son assise légèrement arrondie, vous passerez de longues heures à déjeuner tout en profitant des beaux j",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 59.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-repas-outdoor-plastique-blanc-azur-21677",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_7a30a126-9e48-459f-9b1b-638f5d4b4a3b.jpg?v=1734538255",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "AZUR",
-        "Chaises",
-        "Chaises repas"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
       "source": "feed"
     },
     {
@@ -18142,9 +17550,9 @@
       "materials": [],
       "styles": [
         "Assises",
-        "best-seller",
         "Chaises",
-        "Chaises hautes"
+        "Chaises hautes",
+        "Famiroot"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -18415,30 +17823,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11739766718804",
-      "store": "zago",
-      "title": "Table basse 140cm TRIDAN",
-      "description": "Une nouvelle collection arrive chez Zago, la collection Tridan . Réalisée en chataîgner, nous sommes prêt à vous offrir toute la chaleur qu'offrent les meubles en bois. Le châtaigner est un bois dur qui offre une grande résistance, d'où son succès dans l'univers du meuble. Il joue également un rôle de répulsif contre les araignées et leur toile. On adore cette table basse, avec le charme du bois. ",
-      "category": "table_basse",
-      "rawCategory": "Meubles meublants > Tables > Tables basses",
-      "price": 479.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/table-basse-chataignier-140cm-tridan-21230",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_2f3e1b47-eab0-41c0-945d-e7e119bf725f.jpg?v=1734520484",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "Meubles meublants",
-        "Tables",
-        "Tables basses"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11739746861396",
       "store": "zago",
       "title": "Fauteuil velours côtelé vert sapin",
@@ -18631,30 +18015,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11739683553620",
-      "store": "zago",
-      "title": "Fauteuil cuir noir pieds frêne naturel",
-      "description": "Ce fauteuil propose un air un brin vintage avec son revêtement en cuir noir, on adore l'association de ce tissu et de sa structure en frêne foncé. Cette matière se nettoie facilement. Le fauteuil Pablo en bois se mariera parfaitement à votre décoration. Dans votre séjour, chambre, bureau, il saura trouver sa place et répondre à votre besoin. En plus d'être beau, ce fauteuil est confortable. Pour p",
-      "category": "canape",
-      "rawCategory": "Assises > Fauteuils - Canapés > Fauteuils",
-      "price": 479.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/fauteuil-cuir-noir-pieds-frene-naturel-pablo-21166",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_82009739-614e-424b-95ee-5a2affeb37a1.jpg?v=1734517896",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Famiroot",
-        "Fauteuils",
-        "Fauteuils - Canapes"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11739673919828",
       "store": "zago",
       "title": "Fauteuil velours gris pieds frêne brûlé",
@@ -18673,54 +18033,6 @@
         "Famiroot",
         "Fauteuils",
         "Fauteuils - Canapes"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739662582100",
-      "store": "zago",
-      "title": "Sur matelas 160 x 200 cm TOPPER",
-      "description": "Améliorez le confort de votre literie grâce à ce sur-matelas de 5 cm d'épaisseur. Il présente l'avantage d'améliorer votre posture et d'absorber l'humidité. Un gros plus côté hygénique qui offrira une plus grande longévité de vie à votre matelas. Il se fixe à votre matelas au moyen de lanières à chaque coin. Une fois installé, il ne glisse pas. Disponible également en dimension 140 x 190 cm, il es",
-      "category": "matelas",
-      "rawCategory": "Literie > Matelas - surmatelas > Matelas adultes",
-      "price": 369,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/sur-matelas-160-x-200-cm-topper-21136",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_4158d1cb-54fa-4dd0-afa3-e2acee1d343a.jpg?v=1734516886",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "Literie",
-        "Matelas",
-        "Matelas - surmatelas"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739662319956",
-      "store": "zago",
-      "title": "Sur matelas 140 x 190 cm TOPPER",
-      "description": "Améliorez le confort de votre literie grâce à ce sur-matelas de 5 cm d'épaisseur. Il présente l'avantage d'améliorer votre posture et d'absorber l'humidité. Un gros plus côté hygénique qui offrira une plus grande longévité de vie à votre matelas. Il se fixe à votre matelas au moyen de lanières à chaque coin. Une fois installé, il ne glisse pas. Disponible également en dimension 160 x 190 cm, il es",
-      "category": "matelas",
-      "rawCategory": "Literie > Matelas - surmatelas > Matelas adultes",
-      "price": 299,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/sur-matelas-140-x-190-cm-topper-21135",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_a2e179a7-2e40-4cff-8e29-f643c0fa1efd.jpg?v=1734516856",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "Literie",
-        "Matelas",
-        "Matelas - surmatelas"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -18771,7 +18083,7 @@
         "Matelas - surmatelas"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -18795,7 +18107,7 @@
         "Sommiers"
       ],
       "dimensionsCm": null,
-      "availability": "in stock",
+      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -18809,30 +18121,6 @@
       "currency": "EUR",
       "url": "https://www.zago-store.com/products/matelas-memoire-de-forme-haute-resilience-140-x-190-cm-nash-21131",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_cee243d1-9ede-4979-b7dd-284775033447.jpg?v=1734516715",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Famiroot",
-        "Literie",
-        "Matelas",
-        "Matelas - surmatelas"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739659075924",
-      "store": "zago",
-      "title": "Matelas 160 x 200 cm NASH",
-      "description": "Grâce a sa composition, sa fermeté tonique, sa mousse haute résilience, ce matelas vous offrira des nuits d'un sommeil réparateur. Le stretch utilisé, associé à la mousse vont permettre une meilleure respiration de votre matelas. D'autres dimensions sont également disponibles : - 90 x 190 cm - 140 x 190 cm",
-      "category": "matelas",
-      "rawCategory": "Literie > Matelas - surmatelas > Matelas adultes",
-      "price": 439,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/matelas-memoire-de-forme-haute-resilience-160-x-200-cm-nash-21129",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_abf5d93f-e15b-470c-83a5-41c633ff1b2c.jpg?v=1734516641",
       "brand": "ZAGO STORE",
       "colors": [],
       "materials": [],
@@ -19132,30 +18420,6 @@
       ],
       "dimensionsCm": null,
       "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739452703060",
-      "store": "zago",
-      "title": "Tapis Line beige 160x230 cm",
-      "description": "Ces tapis en pure laine et fibres synthétiques, apportent chaleur et confort. Craquez pour un produit de haute-qualité gr^ce à sa fabrication authentique belge. Un tapis intemporel qui se marie à toutes les décorations. Ce tapis gris avec des jeux linéaires trouvera sa place dans votre intérieur. La laine possédant des propriétés isolantes, les tapis Osta apporte de la chaleur. Dimension : 160 x 2",
-      "category": "tapis",
-      "rawCategory": "Décoration > Accessoires de décoration > Tapis",
-      "price": 579,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/tapis-line-beige-160x230-cm-osta-20972",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_f155e60c-77a1-41ab-a6d9-d9d65bbd322a.jpg?v=1734511565",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Accessoires de decoration",
-        "Decoration",
-        "Famiroot",
-        "Tapis"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
       "source": "feed"
     },
     {
@@ -19577,30 +18841,6 @@
       "currency": "EUR",
       "url": "https://www.zago-store.com/products/chaise-de-bar-pivotante-gris-fonce-pieds-metal-moss-20748",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_76b7ce1d-850d-4f40-b96d-334e20f9f200.jpg?v=1734504614",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises hautes",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11739115094356",
-      "store": "zago",
-      "title": "Chaise hauteur plan de travail pivotante grise claire",
-      "description": "Le tabouret de bar Moss vous séduira pour son style industriel et vintage. Installez-vous confortablement à votre plan de travail ou bar avec cette chaise, ultra-confortable de par la densité de son garnissage, sa matière en tissu et surtout sa forme enveloppante. Le petit plus de cette chaise : elle est pivotante , de quoi ravir un grand nombre, ses quatre pieds en métal assurent une superbe stab",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises hautes",
-      "price": 101.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-plan-de-travail-pivotante-gris-clair-pieds-metal-moss-20747",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_387c3d25-f743-42c0-82fb-35bed56a2f44.jpg?v=1734504570",
       "brand": "ZAGO STORE",
       "colors": [],
       "materials": [],
@@ -20383,30 +19623,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11738986053972",
-      "store": "zago",
-      "title": "Console métal bleu",
-      "description": "Craquez pour cette console en métal bleu gris . Le plateau est composé de métal émaillé de couleur bleu gris. Les pieds, eux sont en laiton antique brossé . On apprécie ses dimensions compactes . En effet, celle-ci mesure 1 mètre de long, 80 cm de hauteur et 40 cm de profondeur. Ainsi, vous pouvez tout à fait l'utiliser dans une entrée de petite taille . Chez Zago, on aime aussi la mettre en valeu",
-      "category": "rangement",
-      "rawCategory": "Meubles meublants > Meubles de salon - salle à manger > Consoles",
-      "price": 174.5,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/console-en-metal-gris-bleu-et-laiton-de-100-cm-olia-19909",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_b396aa1c-d0f1-456b-85d8-b9a38e3b563b.jpg?v=1734495641",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Consoles",
-        "Famiroot",
-        "Meubles de salon - salle a manger",
-        "Meubles meublants"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11738958070100",
       "store": "zago",
       "title": "Chaise snack grise",
@@ -20449,30 +19665,6 @@
         "Chaises",
         "Chaises hautes",
         "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738826572116",
-      "store": "zago",
-      "title": "Suspension 4 couleurs",
-      "description": "Le luminaire suspension apporte un éclairage optimal et habille votre pièce, que ce soit le séjour, la chambre ou la cuisine, c'est l'élément parfait pour apporter une touche finale à votre décoration. Cette suspension colorée offre une ambiance rétro et pop à votre intérieur. Suspension composée de 4 luminaires, aux couleurs vives. Vendu sans ampoules.",
-      "category": "luminaire_plafond",
-      "rawCategory": "Décoration > Luminaires > Lustres / Suspensions / Plafonniers / Spots",
-      "price": 67.6,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/suspension-en-fer-et-aluminium-4-couleurs-cuatro-susp-cuatro",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_e68093d4-ec06-4e6d-9275-df78fc175e16.jpg?v=1734488076",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "CUATRO",
-        "Decoration",
-        "Famiroot",
-        "Luminaires"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -20695,30 +19887,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11738602078548",
-      "store": "zago",
-      "title": "Chaise snack grise",
-      "description": "Ça y est, vous êtes bien installé ? La soirée peut enfin commencer ! Craquez-vous aussi pour cette chaise snack noire Izzy et son design minimaliste épuré. Parfaite pour vos soirées entre amis autour d'un petit apéritif improvisé ! Prenez-vous aussi de la hauteur et une dose de confort avec notre collection Izzy, pensez à jouer avec les couleurs pour un effet mix and match réussi. Disponible en bl",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises hautes",
-      "price": 71.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-snack-grise-izzy-18902",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_04343bbb-54da-439a-b459-31dc6670f691.jpg?v=1734482231",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises hautes",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11738600866132",
       "store": "zago",
       "title": "Chaise snack blanche",
@@ -20782,9 +19950,9 @@
       "materials": [],
       "styles": [
         "Assises",
+        "best-seller",
         "best-sellers",
-        "Chaises",
-        "Chaises repas"
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21007,54 +20175,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11738561970516",
-      "store": "zago",
-      "title": "Consoles gigognes (set de 2)",
-      "description": "Laissez-vous séduire par ce set de deux consoles gigognes en teck recyclé. La plus grande mesure 90 cm de longueur, 35 cm de profondeur et 80 cm de hauteur. La plus petite offre des dimensions de 84 cm de longueur, 35 cm de profondeur et 75 cm de hauteur. Le teck recyclé est un matériau noble qui s'intègre dans de nombreuses décorations. Pour un style bohème, placez-la aux côtés d'autres matières ",
-      "category": "rangement",
-      "rawCategory": "Meubles meublants > Meubles de salon - salle à manger > Consoles",
-      "price": 179.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/consoles-gigognes-en-teck-recycle-et-metal-woody-x-2-18804",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_6a69333b-2093-4c3f-bd98-7abf32c2f439.jpg?v=1734480202",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Consoles",
-        "Famiroot",
-        "Meubles de salon - salle a manger",
-        "Meubles meublants"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738509902164",
-      "store": "zago",
-      "title": "Lampe à poser noire",
-      "description": "On adopte le style vintage avec cette lampe SOMBRERO, et son esthétisme hors du commun Vendu avec système électrique et avec 1 ampoule",
-      "category": "lampe_table",
-      "rawCategory": "Décoration > Luminaires > Lampes à poser",
-      "price": 35.6,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/lampe-sombrero-18659",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_73eb3728-5278-4f7b-8f6c-6a56c4318239.jpg?v=1734477022",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Decoration",
-        "Famiroot",
-        "Lampes a poser",
-        "Luminaires"
-      ],
-      "dimensionsCm": null,
-      "availability": "out of stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11738503414100",
       "store": "zago",
       "title": "Fauteuil en velours bleu",
@@ -21143,8 +20263,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "best-seller",
-        "best-sellers"
+        "best-sellers",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21239,8 +20359,8 @@
       "styles": [
         "Assises",
         "BARI",
-        "Chaises",
-        "Chaises repas"
+        "best-seller",
+        "Chaises"
       ],
       "dimensionsCm": null,
       "availability": "in stock",
@@ -21487,30 +20607,6 @@
       "source": "feed"
     },
     {
-      "id": "zago-11738360217940",
-      "store": "zago",
-      "title": "Cube 1 niche",
-      "description": "On aime ce joli cube en métal 1 niche noir qui donnera à votre intérieur un style industriel. Avec un look inspiré du style loft, il est réalisé en métal brut perforé vieilli avec des soudures apparentes en laiton. Pratique, il peut être utilisé comme rangement d'appoint ou de bout de canapé.",
-      "category": "",
-      "rawCategory": "Meubles meublants > Meubles de salon - salle à manger > Cubes",
-      "price": 83.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/cube-en-metal-1-niche-loft-17894",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_fc2f2d16-9eaa-46e0-96f4-a715c0114be1.jpg?v=1734472197",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Cubes",
-        "Famiroot",
-        "LOFT",
-        "Meubles de salon - salle a manger"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
       "id": "zago-11738357694804",
       "store": "zago",
       "title": "Canapé 3 places en tissu gris foncé",
@@ -21617,30 +20713,6 @@
       "currency": "EUR",
       "url": "https://www.zago-store.com/products/housse-de-coussin-verte-en-feutrine-45-x-45cm-sohan-cou-sohan4545",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_81e3dbe3-418a-4f80-a181-427dc3c35186.jpg?v=1734471683",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Accessoires de decoration",
-        "Coussins",
-        "Decoration",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738335838548",
-      "store": "zago",
-      "title": "Housse de coussin gris foncé",
-      "description": "Donnez à votre intérieur une touche vintage revisitée, avec cette jolie housse de coussin carrée. Il trouvera vite sa place dans une décoration typée néo-industrielle, à l'esprit loft et indus. Autres dimensions disponibles : 45x45 cm et 60x60 cm",
-      "category": "coussin",
-      "rawCategory": "Décoration > Accessoires de décoration > Coussins",
-      "price": 9.95,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/housse-de-coussin-en-coton-gris-carree-45-x-45-cm-teo-17767",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/false_f3b9e93b-bc16-4e69-8ea4-280e4dc645f5.jpg?v=1734471153",
       "brand": "ZAGO STORE",
       "colors": [],
       "materials": [],
@@ -22405,30 +21477,6 @@
       "currency": "EUR",
       "url": "https://www.zago-store.com/products/chaise-en-rotin-noir-et-metal-melody-15423",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/1843a14250a23e31e47970a0655d0148.jpg?v=1742302741",
-      "brand": "ZAGO STORE",
-      "colors": [],
-      "materials": [],
-      "styles": [
-        "Assises",
-        "Chaises",
-        "Chaises repas",
-        "Famiroot"
-      ],
-      "dimensionsCm": null,
-      "availability": "in stock",
-      "source": "feed"
-    },
-    {
-      "id": "zago-11738070810964",
-      "store": "zago",
-      "title": "Chaise en rotin",
-      "description": "Cette chaise en rotin allie avec brio un design moderne, un piétement en métal noir tendance et des fibres naturelles . Ce mélange de matières leur permet d'intégrer des intérieurs aux styles variés. On les retrouve autour d'une table en bois et métal bohème chic (Gypset) mais aussi avec des tables de style industriel, moderne design, ou Scandicraft, cette nouvelle tendance déco qui revisite le st",
-      "category": "chaise",
-      "rawCategory": "Assises > Chaises > Chaises repas",
-      "price": 71.4,
-      "currency": "EUR",
-      "url": "https://www.zago-store.com/products/chaise-rotin-naturel-et-metal-melody-15422",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0842/6186/3764/files/6746e96ec4d29e17208ba547aa5de7d3.jpg?v=1742302580",
       "brand": "ZAGO STORE",
       "colors": [],
       "materials": [],
